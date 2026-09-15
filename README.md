@@ -1,90 +1,27 @@
 # Felipe Burneo Posavac
 
-**Data & AI Solutions Consultant | Python, SQL, FastAPI & Automation**
+Soy consultor freelance de datos, soluciones digitales e IA aplicada. Conecto problemas de negocio con mejoras de procesos, equipos coordinados y soluciones que se pueden validar.
 
-I turn business needs into practical data, AI and automation solutions.
+Tengo formación en Ingeniería Industrial y de Sistemas y experiencia en desarrollo de negocio, supervisión de equipos y trabajo con requisitos, validación y datos. He trabajado en gestión comercial en G y G Bosque, proyectos y personas en FELMIG Motors, supervisión en MAPFRE PERÚ y planeamiento de control de calidad en Ademinsac. Mi interés está en análisis de negocio y operaciones, implementación de soluciones y adopción de IA.
 
-My work sits between business and technology: understanding operational
-problems, structuring requirements, building MVPs, validating implementation
-quality and communicating clearly with both business and technical stakeholders.
+## Proyectos seleccionados
 
-## What I Build
+### [Analítica de reservas multicanal](https://github.com/fburneo/TFM_MasterEvolve)
 
-- Operational platforms for real business workflows.
-- Python and FastAPI backends.
-- SQL and PostgreSQL data models.
-- Process automation and internal tools.
-- Data analysis, KPIs and business reporting.
-- AI-assisted development workflows with human validation.
-- LLM, RAG and automation prototypes.
+Proyecto académico para construir una lectura común de las reservas y priorizar seguimiento. Incluye dashboard, informe, notebook y tratamiento del dato. Una decisión clave: interpretar las diferencias de pago entre canales antes de comparar sus estados. Los resultados no demuestran causalidad ni una mejora comercial atribuible al cambio de web.
 
-## Featured Work
+### [Asistente para explorar adopción de IA](https://github.com/fburneo/RAG_AI_Adoption_Advisor_PYMES_with_Gemini)
 
-### Vehicle Rental Operational Platform
+MVP académico con Gemini, recuperación de información, fuentes y pruebas acotadas. Demuestra cómo delimitar un caso de uso y evaluar respuestas. El corpus es de demostración; no representa un despliegue empresarial ni resultados obtenidos con clientes.
 
-Private production project and anonymized case study.
+## Cómo trabajo
 
-End-to-end platform connecting website checkout, customer portal, backoffice,
-payments, document workflows, fleet operations, automated communication and
-deployment workflows.
+Entender el proceso y sus restricciones → concretar prioridades y requisitos → comprobar resultados con criterios claros. Uso SQL, Python y asistentes de IA cuando aportan al problema, con revisión humana sobre el resultado.
 
-**Stack:** Python, FastAPI, PostgreSQL, Alembic, Docker, Stripe, GitHub Actions,
-pytest, JavaScript, HTML/CSS and DigitalOcean.
+Barcelona · [LinkedIn](https://www.linkedin.com/in/fburneoposavac/)
 
-**Estimated impact:** 40%+ reduction in operational handling time per booking,
-65%+ faster customer booking flow and 37% increase in average sales ticket
-compared with the previous website.
+---
 
-### SQL EDA / Rental Operations Analytics
+**English**
 
-Public SQL and analytics project focused on rental operations.
-
-- PostgreSQL relational model and star schema.
-- Fact and dimension tables for operational analysis.
-- SQL queries for bookings, revenue, channels, locations, cancellations,
-  incidents and promotions.
-- Executive-oriented insights from operational data.
-
-### Retail Repeat Purchase ML Model
-
-Machine learning project focused on customer repeat purchase probability.
-
-- Predictive modeling with Python and scikit-learn.
-- Business interpretation using lift and customer prioritization.
-- Model comparison and evaluation for 30, 60 and 90-day purchase windows.
-
-## Current Focus
-
-- Data & AI solutions.
-- Python automation.
-- Product/data analytics.
-- Backend APIs for operational workflows.
-- AI-assisted delivery with controlled validation.
-- Data engineering and AI engineering foundations.
-
-## Core Stack
-
-**Languages and data:** Python, SQL, Pandas, NumPy, scikit-learn.
-
-**Backend and APIs:** FastAPI, Django, Flask, REST APIs.
-
-**Databases:** PostgreSQL, MySQL, Alembic.
-
-**Delivery and quality:** Docker, Git, GitHub Actions, pytest, Ruff.
-
-**Business and analytics:** Power BI, Tableau, Excel, requirements analysis,
-process mapping and stakeholder communication.
-
-**AI and automation:** LLM prototypes, RAG foundations, HuggingFace, N8N,
-AI-assisted development workflows.
-
-## Links
-
-- LinkedIn: <https://www.linkedin.com/in/fburneoposavac/>
-- Portfolio: pending
-
-## Notes
-
-Some production work is private for confidentiality reasons. Public case
-studies use anonymized business context, fake data and sanitized architecture
-descriptions.
+I am a freelance Data, Digital Solutions & Applied AI Consultant. I connect business problems with process improvements, coordinated teams and solutions that can be validated. My background combines Industrial and Systems Engineering, commercial management, team supervision, planning, requirements and data analysis. The projects above are academic work in multichannel analytics and applied AI, with their scope and limitations documented.
